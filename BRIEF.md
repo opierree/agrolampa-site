@@ -8,7 +8,7 @@
 5. **Pico:** a cena dos parceiros, em que o sol nasce e eles aparecem.
 6. **Movimento-assinatura:** o sol do logo nasce conforme a pessoa rola, e a cada parte do "dia" um dos 9 parceiros aparece no campo.
 7. **Materiais e dados reais:**
-   - WhatsApp: (16) 99178-7430 → https://wa.me/5516991787430
+   - WhatsApp: (11) 99263-6948 → https://wa.me/5511992636948
    - Local: São Carlos/SP (sem endereço físico)
    - CNPJ: 55.681.818/0001-09
    - Logo: Agro Lampa Business (verde-folha + dourado); o arquivo PNG será enviado

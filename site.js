@@ -40,7 +40,7 @@
     if(p.whats)h='<a class="btn btn-folha" href="https://wa.me/'+p.whats+MSG+'" target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>WhatsApp</a>';
     else if(p.tel)h='<a class="btn btn-folha" href="tel:'+p.tel+'"><svg class="icone"><use href="#i-tel"/></svg>Ligar '+esc(p.telTxt)+'</a>';
     else if(p.site)h='<a class="btn btn-folha" href="'+esc(p.site)+'" target="_blank" rel="noopener"><svg class="icone"><use href="#i-seta"/></svg>Pedir orçamento</a>';
-    else h='<a class="btn btn-folha" href="https://wa.me/5516991787430?text='+encodeURIComponent('Olá! Quero falar com '+p.nome+'. Vi no site do Agro Lampa.')+'" target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>Pedir contato</a>';
+    else h='<a class="btn btn-folha" href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero falar com '+p.nome+'. Vi no site do Agro Lampa.')+'" target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>Pedir contato</a>';
     if(p.insta)h+='<a class="btn btn-linha redondo" href="https://instagram.com/'+esc(p.insta)+'" target="_blank" rel="noopener" aria-label="Instagram de '+esc(p.nome)+'"><svg class="icone"><use href="#i-insta"/></svg></a>';
     return '<div class="p-acoes">'+h+'<a class="btn btn-linha" href="parceiro.html?p='+p.id+'">Ver página<svg class="icone"><use href="#i-seta"/></svg></a></div>';
   }
@@ -91,7 +91,7 @@
       lista.innerHTML=itens.length?itens.map(function(it,i){
         if(it.tipo==='cat')return '<li role="option" id="bo-'+i+'"><a href="servicos.html#'+it.c.id+'"><span class="fl sigla"><span>'+icone(it.c.icone)+'</span></span><span><b>'+esc(it.c.nome)+'</b><small>Categoria · '+it.n+(it.n>1?' empresas':' empresa')+'</small></span></a></li>';
         return '<li role="option" id="bo-'+i+'"><a href="parceiro.html?p='+it.p.id+'">'+miniLogo(it.p)+'<span><b>'+esc(it.p.nome)+'</b><small>'+esc(cat(it.p.cat).nome)+' · '+esc(it.p.seg)+'</small></span></a></li>';
-      }).join(''):'<li class="busca-nada">Nada encontrado para “'+esc(q)+'”. <a href="https://wa.me/5516991787430?text='+encodeURIComponent('Olá! Procuro '+q+' em São Carlos.')+'" target="_blank" rel="noopener">Peça uma indicação</a></li>';
+      }).join(''):'<li class="busca-nada">Nada encontrado para “'+esc(q)+'”. <a href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Procuro '+q+' em São Carlos.')+'" target="_blank" rel="noopener">Peça uma indicação</a></li>';
       lista.hidden=false;inp.setAttribute('aria-expanded','true');
     }
     function marcar(i){var lis=lista.querySelectorAll('[role=option]');if(!lis.length)return;sel=(i+lis.length)%lis.length;lis.forEach(function(l,k){l.classList.toggle('ativo',k===sel)});inp.setAttribute('aria-activedescendant','bo-'+sel)}
@@ -161,7 +161,7 @@
     var meio=$('meio-destaque');
     if(meio){
       meio.innerHTML=dest.length?'<div class="grade-cat">'+dest.map(cartao).join('')+'</div>':
-        '<div class="banner-meio"><div><h3>Destaque da semana</h3><p>Com o plano Destaque, sua empresa aparece aqui, primeiro na sua categoria e na faixa de patrocinadores do topo.</p></div><a class="btn btn-ouro" href="https://wa.me/5516991787430?text=Ol%C3%A1!%20Quero%20saber%20do%20plano%20Destaque%20do%20Agro%20Lampa." target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>Quero aparecer aqui</a></div>';
+        '<div class="banner-meio"><div><h3>Destaque da semana</h3><p>Com o plano Destaque, sua empresa aparece aqui, primeiro na sua categoria e na faixa de patrocinadores do topo.</p></div><a class="btn btn-ouro" href="https://wa.me/5511992636948?text=Ol%C3%A1!%20Quero%20saber%20do%20plano%20Destaque%20do%20Agro%20Lampa." target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>Quero aparecer aqui</a></div>';
     }
     var grade=ordem.filter(function(p){return p.plano==='parceiro'});
     lista.innerHTML='<div class="grade-cat">'+grade.map(cartao).join('')+'</div><div class="vazio" id="vazio" hidden></div>';
@@ -176,7 +176,7 @@
       $('titulo-lista').textContent=(v==='todos'?'Todas as empresas':cat(v).nome);
       $('conta-lista').textContent=n+(n===1?' empresa':' empresas');
       var vz=$('vazio');vz.hidden=n>0;
-      if(!n)vz.innerHTML='<h4>Ainda não temos empresas em '+esc(cat(v).nome)+'.</h4><p>Sua empresa atende este segmento? Ela pode ser a primeira.</p><a class="btn btn-ouro" href="https://wa.me/5516991787430?text=Ol%C3%A1!%20Quero%20anunciar%20em%20'+encodeURIComponent(cat(v).nome)+'%20no%20Agro%20Lampa." target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>Quero ser o primeiro</a>';
+      if(!n)vz.innerHTML='<h4>Ainda não temos empresas em '+esc(cat(v).nome)+'.</h4><p>Sua empresa atende este segmento? Ela pode ser a primeira.</p><a class="btn btn-ouro" href="https://wa.me/5511992636948?text=Ol%C3%A1!%20Quero%20anunciar%20em%20'+encodeURIComponent(cat(v).nome)+'%20no%20Agro%20Lampa." target="_blank" rel="noopener"><svg class="icone"><use href="#i-zap"/></svg>Quero ser o primeiro</a>';
     };
     filtros.addEventListener('click',function(e){var b=e.target.closest('[data-filtro]');if(!b)return;var v=b.dataset.filtro;history.replaceState(null,'',v==='todos'?location.pathname:'#'+v);aplicar(v)});
     aplicar((location.hash||'#todos').slice(1));
@@ -196,7 +196,7 @@
     fichas.innerHTML=PARCEIROS.map(function(p){
       var c='';
       if(p.whats)c+='<li><svg class="icone"><use href="#i-zap"/></svg><div><a href="https://wa.me/'+p.whats+'" target="_blank" rel="noopener">'+esc(p.whatsTxt)+'</a><small>WhatsApp</small></div></li>';
-      if(!p.whats&&!p.tel&&!p.site)c+='<li><svg class="icone"><use href="#i-zap"/></svg><div><a href="https://wa.me/5516991787430?text='+encodeURIComponent('Olá! Quero falar com '+p.nome+'. Vi no site do Agro Lampa.')+'" target="_blank" rel="noopener">Pedir contato pelo Agro Lampa</a><small>Contato direto em breve</small></div></li>';
+      if(!p.whats&&!p.tel&&!p.site)c+='<li><svg class="icone"><use href="#i-zap"/></svg><div><a href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero falar com '+p.nome+'. Vi no site do Agro Lampa.')+'" target="_blank" rel="noopener">Pedir contato pelo Agro Lampa</a><small>Contato direto em breve</small></div></li>';
       if(p.tel)c+='<li><svg class="icone"><use href="#i-tel"/></svg><div><a href="tel:'+p.tel+'">'+esc(p.telTxt)+'</a><small>Telefone</small></div></li>';
       if(p.email)c+='<li><svg class="icone"><use href="#i-mail"/></svg><div><a href="mailto:'+esc(p.email)+'">'+esc(p.email)+'</a><small>E-mail</small></div></li>';
       if(p.insta)c+='<li><svg class="icone"><use href="#i-insta"/></svg><div><a href="https://instagram.com/'+esc(p.insta)+'" target="_blank" rel="noopener">@'+esc(p.insta)+'</a><small>Instagram</small></div></li>';
@@ -225,7 +225,7 @@
       var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',P.resumo);
       var C=cat(P.cat);
       var zapLink=P.whats?'https://wa.me/'+P.whats+MSG:null;
-      var pedir='https://wa.me/5516991787430?text='+encodeURIComponent('Olá! Quero falar com '+P.nome+'. Vi no site do Agro Lampa.');
+      var pedir='https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero falar com '+P.nome+'. Vi no site do Agro Lampa.');
       var q=encodeURIComponent(P.nome+', '+(P.endereco||'São Carlos SP'));
       var mapsUrl='https://www.google.com/maps/search/?api=1&query='+q+(P.placeId?'&query_place_id='+P.placeId:'');
       var rotaUrl='https://www.google.com/maps/dir/?api=1&destination='+q+(P.placeId?'&destination_place_id='+P.placeId:'');
