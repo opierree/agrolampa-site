@@ -1,1 +1,15 @@
-{ "cleanUrls": true }
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/cotacoes",
+      "destination": "/mercado",
+      "permanent": true
+    },
+    {
+      "source": "/cotacoes.html",
+      "destination": "/mercado",
+      "permanent": true
+    }
+  ]
+}
