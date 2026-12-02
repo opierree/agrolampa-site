@@ -42,7 +42,7 @@ var PARCEIROS = [
    servicos:["Corretagem de seguros","Administração de seguros"],
    logo:"img/parceiros/logo-lb-seguros.jpg", tom:"#1f2b3a",
    foto:"https://images.unsplash.com/photo-1450101499163-c8848c66ca85?fm=jpg&q=80&w=1400&auto=format&fit=crop", fotoAlt:"Assinatura de documento",
-   whats:"5516996165701", whatsTxt:"(16) 99616-5701", tel:"+551633727200", telTxt:"(16) 3372-7200"},
+   tel:"+551633727200", telTxt:"(16) 3372-7200"},
   {id:"tc", nome:"TC Construtora", cat:"construcao", plano:"parceiro", fundador:true,
    seg:"Construindo sonhos, realizando futuros", resumo:"Construtora de São Carlos. “Construindo sonhos, realizando futuros.”",
    servicos:["Construção"],
