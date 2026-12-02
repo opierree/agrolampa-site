@@ -607,3 +607,15 @@ html{scroll-padding-top:104px}
 .cat-tile.ver-todos .cat-ico{width:40px;height:40px}
 .cat-tile.ver-todos small{margin-left:4px}
 .cat-tile.ver-todos:hover{transform:translateY(-2px)}
+
+/* v6.6 — desempenho: menos efeitos caros no celular, rolagem suave */
+html{-webkit-text-size-adjust:100%}
+.abertura .slide:not(.ativo){visibility:hidden;transition:opacity 1.2s ease,visibility 0s linear 1.2s}
+.abertura .slide.ativo{visibility:visible;transition:opacity 1.2s ease}
+.faixa-trilha,#faixa-trilha{will-change:transform}
+@media (max-width:900px){
+  .topo{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}
+  .btn-claro{backdrop-filter:none;background:rgba(255,255,255,.2)}
+  dialog.ficha::backdrop{backdrop-filter:none}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
