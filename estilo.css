@@ -790,3 +790,20 @@ html{-webkit-text-size-adjust:100%}
   .mk-anuncie{padding:16px}.mk-anuncie b{font-size:17px}.mk-anuncie small{font-size:12px}
   .mk-seta{width:38px;height:38px;font-size:24px}
 }
+
+.mk-home-sec{padding-block:clamp(24px,3vw,40px) 0}
+.mk-home-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.mk-home-topo h2{font-size:clamp(28px,3.4vw,44px)}
+@media (max-width:760px){.mk-home-topo .btn{min-height:42px;padding:10px 18px;font-size:14px}}
+
+/* v7.1 — topo mais compacto */
+@media (min-width:921px){
+  .topo .wrap{height:104px;gap:18px}
+  .marca img{height:92px}
+  .menu{gap:2px}
+  .menu a{padding:8px 11px;font-size:14px}
+  .busca{flex-basis:275px}
+  .busca input{height:40px;font-size:14px;padding-left:40px}
+  .busca-ico{left:14px}
+  .topo .btn{min-height:40px;padding:9px 18px;font-size:14px;gap:8px}
+}

@@ -32,6 +32,13 @@
     desenhar();
   }
 
+  /* ===== Vitrine na página inicial ===== */
+  var home=$('mk-home');
+  if(home){
+    home.innerHTML=ANUNCIOS.slice(0,7).map(card).join('')+
+      '<a class="mk-card mk-anuncie" href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero anunciar no Marketplace do Agro Lampa.')+'" target="_blank" rel="noopener"><span class="mk-anuncie-ico">+</span><b>Anuncie aqui</b><small>Máquinas, animais, veículos, imóveis e produtos do campo.</small><span class="ir">Falar no WhatsApp</span></a>';
+  }
+
   /* ===== Página do anúncio ===== */
   var pag=$('pagina-anuncio');
   if(pag){
