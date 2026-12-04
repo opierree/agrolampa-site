@@ -5,7 +5,7 @@
   var real=function(v){return v?'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):'Consulte'};
   var catNome=function(id){for(var i=0;i<MK_CATEGORIAS.length;i++)if(MK_CATEGORIAS[i].id===id)return MK_CATEGORIAS[i].nome;return ''};
   var PIN='<svg class="mk-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
-  var zap=function(a){return 'https://wa.me/'+a.vendedor.whats+'?text='+encodeURIComponent('Olá! Vi no Marketplace do Agro Lampa e tenho interesse: '+a.titulo+(a.vendedor.codigo?' ('+a.vendedor.codigo+')':'')+'. '+location.origin+'/anuncio?id='+a.id)};
+  var zap=function(a){return 'https://wa.me/'+a.vendedor.whats+'?text='+encodeURIComponent('Olá! Vi no Marketplace Rural do Agro Lampa e tenho interesse: '+a.titulo+(a.vendedor.codigo?' ('+a.vendedor.codigo+')':'')+'. '+location.origin+'/anuncio?id='+a.id)};
 
   var card=function(a){
     return '<a class="mk-card" href="anuncio.html?id='+esc(a.id)+'">'+
@@ -24,7 +24,7 @@
     var desenhar=function(){
       var l=ANUNCIOS.filter(function(a){return atual==='todos'||a.cat===atual});
       grade.innerHTML=l.map(card).join('')+
-        '<a class="mk-card mk-anuncie" href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero anunciar no Marketplace do Agro Lampa.')+'" target="_blank" rel="noopener"><span class="mk-anuncie-ico">+</span><b>Anuncie aqui</b><small>Máquinas, animais, veículos, imóveis e produtos do campo.</small><span class="ir">Falar no WhatsApp</span></a>';
+        '<a class="mk-card mk-anuncie" href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero anunciar no Marketplace Rural do Agro Lampa.')+'" target="_blank" rel="noopener"><span class="mk-anuncie-ico">+</span><b>Anuncie aqui</b><small>Máquinas, animais, veículos, imóveis e produtos do campo.</small><span class="ir">Falar no WhatsApp</span></a>';
       conta.textContent=l.length+(l.length===1?' anúncio':' anúncios');
     };
     filtros.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;atual=b.getAttribute('data-cat');
@@ -36,7 +36,7 @@
   var home=$('mk-home');
   if(home){
     home.innerHTML=ANUNCIOS.slice(0,7).map(card).join('')+
-      '<a class="mk-card mk-anuncie" href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero anunciar no Marketplace do Agro Lampa.')+'" target="_blank" rel="noopener"><span class="mk-anuncie-ico">+</span><b>Anuncie aqui</b><small>Máquinas, animais, veículos, imóveis e produtos do campo.</small><span class="ir">Falar no WhatsApp</span></a>';
+      '<a class="mk-card mk-anuncie" href="https://wa.me/5511992636948?text='+encodeURIComponent('Olá! Quero anunciar no Marketplace Rural do Agro Lampa.')+'" target="_blank" rel="noopener"><span class="mk-anuncie-ico">+</span><b>Anuncie aqui</b><small>Máquinas, animais, veículos, imóveis e produtos do campo.</small><span class="ir">Falar no WhatsApp</span></a>';
   }
 
   /* ===== Página do anúncio ===== */
@@ -44,15 +44,15 @@
   if(pag){
     var id=new URLSearchParams(location.search).get('id')||'';
     var A=null;ANUNCIOS.forEach(function(x){if(x.id===id)A=x});
-    if(!A){pag.innerHTML='<div class="wrap mk-vazio"><h1>Anúncio não encontrado</h1><p>Ele pode ter sido vendido ou retirado do ar.</p><a class="btn btn-folha" href="marketplace.html">Ver o marketplace</a></div>';return}
-    document.title=A.titulo+' — Marketplace Agro Lampa';
+    if(!A){pag.innerHTML='<div class="wrap mk-vazio"><h1>Anúncio não encontrado</h1><p>Ele pode ter sido vendido ou retirado do ar.</p><a class="btn btn-folha" href="marketplace.html">Ver o Marketplace Rural</a></div>';return}
+    document.title=A.titulo+' — Marketplace Rural Agro Lampa';
     var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',A.titulo+' · '+A.cidade+' · '+real(A.preco));
     var V=A.vendedor,F=A.fotos;
     var thumbs=F.map(function(f,i){return '<button type="button" class="mk-thumb'+(i===0?' ativo':'')+'" data-i="'+i+'" aria-label="Foto '+(i+1)+'"><img src="'+esc(f)+'" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>'}).join('');
     var outros=ANUNCIOS.filter(function(x){return x.id!==A.id}).slice(0,4);
     pag.innerHTML=
       '<div class="wrap mk-pag">'+
-        '<nav class="mk-trilha" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><a href="marketplace.html">Marketplace</a><span>/</span><span>'+esc(catNome(A.cat))+'</span></nav>'+
+        '<nav class="mk-trilha" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><a href="marketplace.html">Marketplace Rural</a><span>/</span><span>'+esc(catNome(A.cat))+'</span></nav>'+
         '<div class="mk-pag-grade">'+
           '<div class="mk-galeria">'+
             '<div class="mk-palco"><img id="mk-principal" src="'+esc(F[0])+'" alt="'+esc(A.titulo)+'" onerror="this.style.visibility=\'hidden\'" onload="this.style.visibility=\'\'">'+
