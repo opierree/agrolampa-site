@@ -619,3 +619,55 @@ html{-webkit-text-size-adjust:100%}
   dialog.ficha::backdrop{backdrop-filter:none}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* v6.7 — categorias compactas + matéria LB Seguros */
+.categorias{padding-block:clamp(48px,6vw,80px)}
+.grade-categorias{grid-template-columns:repeat(6,1fr);gap:12px}
+.cat-tile{min-height:0;padding:16px 10px;gap:6px;border-radius:16px}
+.cat-tile .cat-ico{width:38px;height:38px}
+.cat-tile b{font-size:14.5px}
+.cat-tile small{font-size:12px}
+.cat-tile.ver-todos{padding:12px 20px}
+.cat-tile.ver-todos .cat-ico{width:30px;height:30px}
+@media (max-width:900px){.grade-categorias{grid-template-columns:repeat(3,1fr);gap:10px}.cat-tile{min-height:0;padding:12px 6px}.cat-tile .cat-ico{width:32px;height:32px}.cat-tile b{font-size:13px}.cat-tile small{font-size:11px}}
+
+.materia{background:var(--canvas);padding-block:clamp(56px,7vw,96px)}
+.materia-capa{position:relative;border-radius:28px;overflow:hidden;min-height:clamp(300px,38vw,440px);display:flex;align-items:flex-end;background:var(--campo);isolation:isolate}
+.materia-capa>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.materia-capa::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,20,10,.9),rgba(8,20,10,.25) 70%)}
+.materia-capa-txt{padding:clamp(24px,4vw,44px);display:grid;gap:12px;max-width:860px}
+.materia-tag{justify-self:start;background:var(--ouro-claro);color:var(--tinta);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px}
+.materia-capa h2{color:#fff;font-size:clamp(26px,3.6vw,46px);line-height:1.1}
+.materia-logo{position:absolute;top:clamp(16px,2.5vw,28px);right:clamp(16px,2.5vw,28px);background:#fff;border-radius:16px;padding:8px;box-shadow:0 14px 30px -18px rgba(0,0,0,.5)}
+.materia-logo img{display:block;width:clamp(76px,9vw,120px);height:auto;border-radius:10px}
+.materia-corpo{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(32px,4vw,56px)}
+.materia-texto{display:grid;gap:14px}
+.materia-lide{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--tinta)}
+.materia h3{font:600 clamp(22px,2.2vw,28px)/1.2 var(--display);letter-spacing:-.01em;margin-top:6px}
+.materia p{color:var(--tinta-suave)}
+.materia strong,.materia b{color:var(--tinta)}
+.materia-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.materia-chips li{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.materia-chips li:last-child{background:var(--folha);border-color:var(--folha);color:#fff}
+.materia-foto{margin:0}
+.materia-foto img{display:block;width:100%;height:auto;border-radius:22px;aspect-ratio:4/3;object-fit:cover}
+.materia-foto figcaption{font-size:13px;color:var(--tinta-suave);margin-top:10px}
+.materia-agro{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,4vw,56px);align-items:stretch;margin-top:clamp(40px,5vw,72px);background:#fff;border:1px solid var(--linha);border-radius:28px;overflow:hidden}
+.materia-agro-foto{margin:0;min-height:280px;background:var(--campo)}
+.materia-agro-foto img{display:block;width:100%;height:100%;object-fit:cover}
+.materia-agro-txt{padding:clamp(24px,3.5vw,44px) clamp(24px,3.5vw,44px) clamp(24px,3.5vw,44px) 0;display:grid;gap:12px;align-content:center}
+.materia-lista{list-style:none;display:grid;gap:8px}
+.materia-lista li{position:relative;padding-left:22px;color:var(--tinta-suave)}
+.materia-lista li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--folha)}
+.materia-contato{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px;padding:18px 22px;background:var(--floresta);color:#fff;border-radius:22px}
+.materia-contato img{width:64px;height:64px;border-radius:12px;background:#fff;object-fit:contain}
+.materia-contato div{display:grid;gap:2px;flex:1;min-width:220px}
+.materia-contato b{color:#fff;font:600 19px/1.2 var(--display)}
+.materia-contato span{color:rgba(255,255,255,.8);font-size:14px}
+@media (max-width:900px){
+  .materia-corpo,.materia-agro{grid-template-columns:1fr}
+  .materia-agro-txt{padding:0 22px 26px}
+  .materia-agro-foto{min-height:220px}
+  .materia-contato .btn{width:100%;justify-content:center}
+}
+.categorias-topo h2{max-width:24ch;font-size:clamp(28px,3.4vw,44px)}
