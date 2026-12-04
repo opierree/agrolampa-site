@@ -45,7 +45,7 @@
     var id=new URLSearchParams(location.search).get('id')||'';
     var A=null;ANUNCIOS.forEach(function(x){if(x.id===id)A=x});
     if(!A){pag.innerHTML='<div class="wrap mk-vazio"><h1>Anúncio não encontrado</h1><p>Ele pode ter sido vendido ou retirado do ar.</p><a class="btn btn-folha" href="marketplace.html">Ver o Marketplace Rural</a></div>';return}
-    document.title=A.titulo+' — Marketplace Rural Agro Lampa';
+    document.title=A.titulo+' — Marketplace Rural Agro Lampa | São Carlos e região';
     var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',A.titulo+' · '+A.cidade+' · '+real(A.preco));
     var V=A.vendedor,F=A.fotos;
     var thumbs=F.map(function(f,i){return '<button type="button" class="mk-thumb'+(i===0?' ativo':'')+'" data-i="'+i+'" aria-label="Foto '+(i+1)+'"><img src="'+esc(f)+'" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>'}).join('');

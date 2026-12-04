@@ -224,7 +224,7 @@
     if(!P){
       pag.innerHTML='<div class="wrap pp-vazio"><h1>Empresa não encontrada</h1><p>Veja todas as empresas parceiras na página de serviços.</p><a class="btn btn-folha" href="servicos.html">Ver os serviços</a></div>';
     }else{
-      document.title=P.nome+' — Agro Lampa Business';
+      document.title=P.nome+' — Agro Lampa Business | São Carlos e região';
       var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',P.resumo);
       var C=cat(P.cat);
       var zapLink=P.whats?'https://wa.me/'+P.whats+MSG:null;
