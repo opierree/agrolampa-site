@@ -632,18 +632,17 @@ html{-webkit-text-size-adjust:100%}
 .cat-tile:hover{transform:translateY(-2px)}
 @media (max-width:900px){.grade-categorias{grid-template-columns:repeat(2,1fr);gap:6px}.cat-tile{min-height:0;padding:8px 10px}.cat-tile b{font-size:12.5px}}
 
-.materias-home{padding-block:0 clamp(24px,3vw,40px)}
-.materia-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:min(300px,100%);aspect-ratio:4/5;border-radius:22px;overflow:hidden;color:#fff;text-decoration:none;background:var(--campo);isolation:isolate;box-shadow:0 24px 40px -30px rgba(16,41,26,.6)}
-.materia-card .mc-fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s var(--ease)}
-.materia-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,20,10,.9),rgba(8,20,10,.05) 60%)}
-.materia-card:hover .mc-fundo{transform:scale(1.05)}
-.mc-logo{position:absolute;top:14px;left:14px;background:#fff;border-radius:10px;padding:5px}
-.mc-logo img{display:block;width:62px;height:auto;border-radius:6px}
-.mc-txt{display:grid;gap:6px;padding:18px}
-.mc-txt small{font-size:12px;font-weight:600;color:var(--ouro-claro);text-transform:uppercase;letter-spacing:.06em}
-.mc-txt b{font:600 19px/1.2 var(--display)}
-.mc-txt .ir{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--ouro-claro)}
-
+.materias-home{padding-block:clamp(32px,4vw,56px) clamp(8px,2vw,24px)}
+.chamada-vertical{width:min(360px,100%);aspect-ratio:3/4;min-height:0}
+.chamada-vertical div{padding:26px}
+.chamada-vertical h3{font-size:clamp(26px,2.6vw,34px);line-height:1.05}
+.chamada-vertical p{font-size:15px}
+.cv-tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ouro-claro)}
+.cv-logo{position:absolute;top:16px;left:16px;background:#fff;border-radius:12px;padding:5px;line-height:0}
+.cv-logo img{width:58px;height:auto;border-radius:7px}
+.chamada-vertical:hover img{transform:none}
+.chamada-vertical:hover>img{transform:scale(1.05)}
+.chamada-vertical .cv-logo img{position:static;transform:none!important}
 .materia-pp{display:grid;gap:14px}
 .mt-tag{justify-self:start;background:var(--ouro-claro);color:var(--tinta);font-weight:600;font-size:12.5px;padding:5px 12px;border-radius:999px}
 .mt-capa{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/7;background:var(--campo)}

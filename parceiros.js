@@ -46,7 +46,7 @@ var PARCEIROS = [
    materia:{
      titulo:"LB Seguros: há mais de 40 anos protegendo São Carlos, do carro da família à frota do campo",
      chamada:"Fomos conhecer a LB Seguros e mostrar como ela pode proteger quem vive do campo.",
-     capa:"https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?fm=jpg&q=75&w=900&auto=format&fit=crop",
+     capa:"https://unsplash.com/photos/CZqkFfvxYcA/download?w=900",
      foto:"img/parceiros/lb-entrevista.jpg", fotoLegenda:"Agro Lampa em conversa com a LB Seguros, no escritório da Rua Nove de Julho.",
      fotoCampo:"https://images.unsplash.com/photo-1500937386664-56d1dfef3854?fm=jpg&q=75&w=900&auto=format&fit=crop",
      html:'<p class="mt-lide">Para quem procura uma seguradora de confiança, o Agro Lampa foi conhecer de perto a <strong>LB Seguros</strong>, uma das mais tradicionais de São Carlos. Lá conversamos sobre a história da empresa e os segmentos que ela atende.</p>'+
