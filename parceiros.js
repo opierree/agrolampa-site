@@ -108,7 +108,28 @@ var PARCEIROS = [
    seg:"Estética automotiva", resumo:"Lavagem, polimento e estética automotiva em São Carlos. R. Dom Pedro II, 2461 – Vila Monteiro. Seg a sex 8h–18h, sáb 8h–13h.",
    servicos:["Lavagem","Polimento","Estética automotiva"],
    logo:"img/parceiros/logo-azevedo.jpg", cheio:true, tom:"#1f3a5a", foto:"https://images.unsplash.com/photo-1762933855598-273a51b47649?fm=jpg&q=80&w=900&auto=format&fit=crop", fotoAlt:"Carro sendo lavado com espuma",
-   whats:"5516992456052", whatsTxt:"(16) 99245-6052", insta:"azevedoesteticaauto"},
+   whats:"5516992456052", whatsTxt:"(16) 99245-6052", insta:"azevedoesteticaauto",
+   materia:{
+     titulo:"Azevedo Estética Automotiva: há mais de 10 anos cuidando de cada detalhe do seu veículo, da cidade ao campo",
+     capa:"img/parceiros/azevedo-fachada.jpg",
+     foto:"img/parceiros/azevedo-entrevista.jpg", fotoLegenda:"Agro Lampa com a Alessandra, na Azevedo Estética Automotiva.",
+     fotoCampo:"img/parceiros/azevedo-lavagem.jpg",
+     html:'<p class="mt-lide">O Agro Lampa foi conhecer de perto a <strong>Azevedo Estética Automotiva</strong>, que atua há <strong>mais de dez anos</strong> em São Carlos. Lá fomos recebidos pela Alessandra, que mostrou como funciona o trabalho da equipe, com direito a um cafezinho na caneca da casa.</p>'+
+       '<h3>Cuidado por dentro e por fora</h3>'+
+       '<p>A Azevedo trabalha com a parte estética do veículo, cuidando da pintura e do interior:</p>'+
+       '<ul class="mt-chips"><li>Vitrificação</li><li>Polimento e cristalização</li><li>Polimento de farol</li><li class="ag">Higienização com ozônio</li><li>Lavagem de bancos</li></ul>'+
+       '<p>O cuidado com o verniz preserva a pintura e dá mais qualidade e vida ao veículo.</p>'+
+       '[[FOTO]]'+
+       '<h3>Antes e depois na prática</h3>'+
+       '<p>Para mostrar o resultado, a equipe recebeu uma <strong>Chevrolet S10</strong> e fez o serviço completo, com lavagem e higienização interna. Como diz a equipe: <em>“cada veículo e cada cliente tem uma necessidade diferente”</em>, e a Azevedo está pronta para atender as particularidades de cada um.</p>'+
+       '[[CAMPO]]'+
+       '<h3>E o agro com isso?</h3>'+
+       '<p>A caminhonete de quem vive do campo trabalha pesado: estrada de terra, poeira, barro e lama. O interior também sofre, com o pó e o cheiro entrando nos bancos, tapetes e no ar-condicionado. Para esses veículos, vale pensar em:</p>'+
+       '<ul class="mt-lista"><li><b>Higienização interna com ozônio</b>, que vai além da limpeza dos bancos e cuida do ar dentro da cabine.</li><li><b>Lavagem de bancos</b>, para tirar a sujeira impregnada no tecido.</li><li><b>Polimento e vitrificação</b>, que ajudam a proteger a pintura do sol forte e da sujeira do dia a dia.</li><li><b>Polimento de farol</b>, para recuperar a visibilidade nas estradas rurais à noite.</li></ul>'+
+       '<p>Além do uso, um veículo bem cuidado também conserva valor na hora de vender ou trocar.</p>'+
+       '<h3>Como agendar</h3>'+
+       '<p>O primeiro passo é uma avaliação: mande uma mensagem no WhatsApp, agende um horário e leve o veículo até a Azevedo para a equipe ver o que ele precisa.</p>'
+   }},
   {id:"om", endereco:"R. Rio Araguaia, 246 – Jardim Jockei Club A, São Carlos/SP", placeId:"ChIJqfhZj-twuJQRx0RoWJA_rRI",
    nome:"OM Baterias", cat:"veiculos", plano:"parceiro",
    seg:"Baterias automotivas", resumo:"Baterias automotivas em São Carlos. R. Rio Araguaia, 246 – Jardim Jockei Club A.",
