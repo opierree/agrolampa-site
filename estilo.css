@@ -685,3 +685,5 @@ html{-webkit-text-size-adjust:100%}
 
 .materias-grade{display:flex;flex-wrap:wrap;gap:20px}
 @media (max-width:760px){.materias-grade{display:grid;grid-template-columns:1fr 1fr;gap:12px}.materias-grade .chamada-vertical{width:100%;border-radius:20px}.materias-grade .chamada-vertical div{padding:14px;gap:6px}.materias-grade .chamada-vertical h3{font-size:18px}.materias-grade .chamada-vertical p{display:none}.materias-grade .cv-logo{top:10px;left:10px;padding:4px;border-radius:9px}.materias-grade .cv-logo img{width:42px}.materias-grade .cv-tag{font-size:10px}}
+.chamada-vertical::before{background:linear-gradient(to top,rgba(6,16,8,.92) 0%,rgba(6,16,8,.78) 30%,rgba(6,16,8,.4) 55%,rgba(6,16,8,0) 75%)}
+.chamada-vertical h3,.chamada-vertical p,.chamada-vertical .cv-tag{text-shadow:0 1px 12px rgba(0,0,0,.45)}
