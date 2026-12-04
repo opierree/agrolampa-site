@@ -270,12 +270,22 @@
         outros.slice(0,3).map(function(x){return '<a class="pp-mini-card" href="parceiro.html?p='+x.id+'">'+miniLogo(x)+'<span><b>'+esc(x.nome)+'</b><small>'+esc(cat(x.cat).nome)+'</small></span></a>'}).join('')+
         '</div><a class="btn btn-linha" href="servicos.html">Ver todas as empresas<svg class="icone"><use href="#i-seta"/></svg></a></div></section>';
 
+      var M=P.materia,materia='';
+      if(M){
+        var fig=function(src,leg,cls){return '<figure class="mt-fig'+(cls?' '+cls:'')+'"><img src="'+esc(src)+'" alt="'+esc(leg||'')+'" loading="lazy" onerror="this.parentNode.remove()">'+(leg?'<figcaption>'+esc(leg)+'</figcaption>':'')+'</figure>'};
+        materia='<section class="pp-bloco materia-pp" id="materia"><span class="mt-tag">Matéria Agro Lampa</span>'+
+          '<div class="mt-capa"><img src="'+esc(M.capa)+'" alt="" onerror="this.remove()"><span class="mt-logo">'+(P.logo?'<img src="'+esc(P.logo)+'" alt="'+esc(P.nome)+'">':'')+'</span></div>'+
+          '<h2 class="mt-titulo">'+esc(M.titulo)+'</h2>'+
+          M.html.replace('[[FOTO]]',M.foto?fig(M.foto,M.fotoLegenda):'').replace('[[CAMPO]]',M.fotoCampo?fig(M.fotoCampo,'','mt-campo'):'')+
+          '</section>';
+      }
       pag.innerHTML=
         '<section class="pp-topo" style="--tom:'+P.tom+'">'+(P.foto?'<img class="pp-capa" src="'+esc(P.foto)+'" alt="'+esc(P.fotoAlt||'')+'" onerror="this.remove()">':'')+
           '<div class="wrap"><nav class="pp-trilha" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><a href="servicos.html">Serviços</a><span>/</span><a href="servicos.html#'+C.id+'">'+esc(C.nome)+'</a></nav>'+
           '<div class="pp-id">'+logoBox(P,'pp-logo')+'<div><p class="pp-cat">'+esc(C.nome)+(P.seloTexto?' · '+esc(P.seloTexto):P.desde?' · Desde '+P.desde:'')+'</p><h1>'+esc(P.nome)+'</h1><p class="pp-seg">'+esc(P.seg)+'</p>'+
           '<div class="pp-acoes">'+botaoPrincipal+(P.insta?'<a class="btn btn-claro" href="https://instagram.com/'+esc(P.insta)+'" target="_blank" rel="noopener"><svg class="icone"><use href="#i-insta"/></svg>Instagram</a>':'')+(temMapa?'<a class="btn btn-claro" href="'+rotaUrl+'" target="_blank" rel="noopener">Como chegar</a>':'')+'</div></div></div></div></section>'+
         '<div class="wrap pp-grade"><div class="pp-principal">'+
+          materia+
           '<section class="pp-bloco"><h2>Sobre</h2><p class="pp-texto">'+esc(P.resumo)+'</p></section>'+
           '<section class="pp-bloco"><h2>Serviços</h2>'+servicos+'</section>'+galeria+avaliacoes+
         '</div><aside class="pp-lado"><div class="pp-card"><h3>Contato</h3><ul class="contatos">'+contatos+'</ul></div>'+horario+endereco+

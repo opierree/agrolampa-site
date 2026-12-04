@@ -42,7 +42,25 @@ var PARCEIROS = [
    servicos:["Corretagem de seguros","Administração de seguros"],
    logo:"img/parceiros/logo-lb-seguros.jpg", tom:"#1f2b3a",
    foto:"https://images.unsplash.com/photo-1450101499163-c8848c66ca85?fm=jpg&q=80&w=900&auto=format&fit=crop", fotoAlt:"Assinatura de documento",
-   tel:"+551633727200", telTxt:"(16) 3372-7200"},
+   tel:"+551633727200", telTxt:"(16) 3372-7200",
+   materia:{
+     titulo:"LB Seguros: há mais de 40 anos protegendo São Carlos, do carro da família à frota do campo",
+     chamada:"Fomos conhecer a LB Seguros e mostrar como ela pode proteger quem vive do campo.",
+     capa:"https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?fm=jpg&q=75&w=900&auto=format&fit=crop",
+     foto:"img/parceiros/lb-entrevista.jpg", fotoLegenda:"Agro Lampa em conversa com a LB Seguros, no escritório da Rua Nove de Julho.",
+     fotoCampo:"https://images.unsplash.com/photo-1500937386664-56d1dfef3854?fm=jpg&q=75&w=900&auto=format&fit=crop",
+     html:'<p class="mt-lide">Para quem procura uma seguradora de confiança, o Agro Lampa foi conhecer de perto a <strong>LB Seguros</strong>, uma das mais tradicionais de São Carlos. Lá conversamos sobre a história da empresa e os segmentos que ela atende.</p>'+
+       '<h3>Quatro décadas de mercado</h3>'+
+       '<p>A LB atua <strong>há mais de 40 anos</strong> em São Carlos e conta hoje com uma carteira de <strong>mais de 5 mil clientes</strong>. A empresa trabalha com todos os segmentos de seguro, no Brasil e no exterior:</p>'+
+       '<ul class="mt-chips"><li>Automóveis</li><li>Frotas e caminhões</li><li>Empresarial</li><li>Rodovias</li><li>Grandes obras</li><li class="ag">Agro</li></ul>'+
+       '[[FOTO]]'+
+       '<h3>E o agro com isso?</h3>'+
+       '<p>Quem vive do campo sabe que um imprevisto pode custar uma safra inteira de trabalho: uma máquina parada, um caminhão acidentado no escoamento ou um problema na sede pesam no caixa, justamente na hora em que não dá para parar.</p>'+
+       '<p>Como a LB já trabalha com frotas, caminhões, empresas e o próprio agro, o produtor consegue concentrar a proteção do negócio num só lugar. Vale levar para a conversa:</p>'+
+       '<ul class="mt-lista"><li><b>Caminhões e frota</b> que levam a produção até a cooperativa, o armazém ou o comprador.</li><li><b>Máquinas e equipamentos</b>: tratores, colheitadeiras e implementos.</li><li><b>Propriedade e estrutura</b>: sede, galpões, armazéns e instalações.</li><li><b>Veículos do dia a dia</b>: a caminhonete e o carro entre a cidade e o sítio.</li><li><b>O negócio rural</b>, com a mesma lógica dos seguros empresariais.</li></ul>'+
+       '[[CAMPO]]'+
+       '<p>Cada propriedade tem uma realidade. O caminho é contar para a LB o que você precisa proteger e montar uma proposta sob medida.</p>'
+   }},
   {id:"tc", nome:"TC Construtora", cat:"construcao", plano:"parceiro", fundador:true,
    seg:"Construindo sonhos, realizando futuros", resumo:"Construtora de São Carlos. “Construindo sonhos, realizando futuros.”",
    servicos:["Construção"],
