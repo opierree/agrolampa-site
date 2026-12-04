@@ -112,7 +112,7 @@ var PARCEIROS = [
    materia:{
      titulo:"Azevedo Estética Automotiva: há mais de 10 anos cuidando de cada detalhe do seu veículo, da cidade ao campo",
      capa:"img/parceiros/azevedo-fachada.jpg",
-     foto:"img/parceiros/azevedo-entrevista.jpg", fotoLegenda:"Agro Lampa com a Alessandra, na Azevedo Estética Automotiva.",
+     foto:"img/parceiros/azevedo-entrevista-2.jpg", fotoLegenda:"Agro Lampa com a Alessandra, na Azevedo Estética Automotiva.",
      fotoCampo:"img/parceiros/azevedo-lavagem.jpg",
      html:'<p class="mt-lide">O Agro Lampa foi conhecer de perto a <strong>Azevedo Estética Automotiva</strong>, que atua há <strong>mais de dez anos</strong> em São Carlos. Lá fomos recebidos pela Alessandra, que mostrou como funciona o trabalho da equipe, com direito a um cafezinho na caneca da casa.</p>'+
        '<h3>Cuidado por dentro e por fora</h3>'+
