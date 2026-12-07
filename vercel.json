@@ -10,6 +10,16 @@
       "source": "/cotacoes.html",
       "destination": "/mercado",
       "permanent": true
+    },
+    {
+      "source": "/contato",
+      "destination": "/sobre",
+      "permanent": true
+    },
+    {
+      "source": "/contato.html",
+      "destination": "/sobre",
+      "permanent": true
     }
   ],
   "headers": [
