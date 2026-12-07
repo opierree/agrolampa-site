@@ -33,12 +33,12 @@
     },
     {
       "source": "/anuncie",
-      "destination": "/sobre",
+      "destination": "/sobre#anuncie",
       "permanent": true
     },
     {
       "source": "/anuncie.html",
-      "destination": "/sobre",
+      "destination": "/sobre#anuncie",
       "permanent": true
     },
     {
