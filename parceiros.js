@@ -65,7 +65,7 @@ var PARCEIROS = [
    seg:"Construindo sonhos, realizando futuros", resumo:"Construtora de São Carlos. “Construindo sonhos, realizando futuros.”",
    servicos:["Construção"],
    logo:"img/parceiros/logo-tc-construtora.jpg", tom:"#8a6a3a",
-   foto:"https://images.unsplash.com/photo-1504307651254-35680f356dfd?fm=jpg&q=80&w=900&auto=format&fit=crop", fotoAlt:"Obra em construção",
+   foto:"img/parceiros/tc-fachada.jpg", fotoAlt:"Fachada de casa moderna com garagem, projeto da TC Construtora",
    whats:"5516991946536", whatsTxt:"(16) 99194-6536", insta:"tcconstrutora.sc"},
   {id:"lampa", endereco:"R. Rio Paraná, 531 – Jardim Jockei Club A, São Carlos/SP", placeId:"ChIJBXejde5wuJQRJ_W1_VJRJjI", horario:["Segunda: fechado", "Ter a sex: 14h às 20h", "Sábado: 9h às 20h", "Domingo: 9h às 19h"],
    nome:"Bar do Lampa", cat:"bebidas", plano:"parceiro", fundador:true, desde:2004,
