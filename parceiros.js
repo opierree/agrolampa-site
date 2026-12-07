@@ -177,5 +177,25 @@ var PARCEIROS = [
    servicos:["Fretamento para empresas","Transfer de aeroporto","Turismo e viagens em grupo","Transporte para eventos"],
    endereco:"São Carlos/SP · atende todo o estado de SP", semMapa:true,
    logo:"img/parceiros/logo-west.jpg", tom:"#1f2b3a", foto:"img/parceiros/west-van.jpg", fotoAlt:"Van da West Transportes no embarque do aeroporto", galeria:["img/parceiros/west-van-quadrada.jpg"],
-   whats:"5516988127909", whatsTxt:"(16) 98812-7909", insta:"west.transportes", site:"https://westtransportes.com.br"}
+   whats:"5516988127909", whatsTxt:"(16) 98812-7909", insta:"west.transportes", site:"https://westtransportes.com.br",
+   materia:{
+     titulo:"West Transportes: há mais de duas décadas levando empresas, eventos e viajantes com conforto, de São Carlos para todo o estado",
+     capa:"img/parceiros/west-capa.jpg",
+     foto:"img/parceiros/west-entrevista.jpg", fotoLegenda:"Agro Lampa na West Transportes, ao lado de uma das vans da frota.",
+     fotoCampo:"img/parceiros/west-interior.jpg",
+     html:'<p class="mt-lide">Qualidade e conforto em cada viagem. O Agro Lampa foi conhecer de perto a <strong>West Transportes</strong>, de São Carlos, que está <strong>há mais de duas décadas</strong> no transporte corporativo e virou referência em mobilidade e turismo na cidade e na região.</p>'+
+       '<h3>Frota moderna e equipe certificada</h3>'+
+       '<p>A West tem <strong>frota moderna</strong>, com vans executivas confortáveis, e uma <strong>equipe altamente treinada e certificada</strong>. A empresa atende:</p>'+
+       '<ul class="mt-chips"><li>Fretamento para empresas</li><li>Transfer premium para aeroportos</li><li>Turismo e viagens em grupo</li><li>Transporte para eventos</li><li class="ag">Suporte bilíngue</li></ul>'+
+       '<p>O <strong>suporte bilíngue</strong> é um diferencial para quem recebe clientes, parceiros ou visitantes de fora do país.</p>'+
+       '[[FOTO]]'+
+       '<h3>Cada detalhe pensado</h3>'+
+       '<p>A West atende empresas, eventos e clientes que buscam um serviço profissional e confiável. Por dentro, as vans têm poltronas estofadas e iluminação interna, porque, como mostra o vídeo, <em>“cada detalhe é pensado”</em> para a viagem ser tranquila e eficiente.</p>'+
+       '[[CAMPO]]'+
+       '<h3>E o agro com isso?</h3>'+
+       '<p>O agro também viaja, e muito. Para quem vive do campo ou trabalha com ele, um transporte confiável resolve situações do dia a dia:</p>'+
+       '<ul class="mt-lista"><li><b>Feiras e eventos do setor</b>: levar a equipe, clientes ou um grupo de produtores a feiras agropecuárias, dias de campo e exposições, todos juntos e sem preocupação com estrada e estacionamento.</li><li><b>Compradores e visitantes de fora</b>: buscar no aeroporto quem vem conhecer a propriedade, a cooperativa ou a empresa, com suporte bilíngue quando o visitante é estrangeiro.</li><li><b>Equipes e colaboradores</b>: transporte organizado de funcionários entre a cidade e a fazenda ou a empresa.</li><li><b>Viagens técnicas e em grupo</b>: visitas a outras propriedades, usinas e centros de pesquisa da região.</li></ul>'+
+       '<h3>Como contratar</h3>'+
+       '<p>Para orçar uma viagem, um transfer ou um fretamento, é só falar com a equipe da West pelo WhatsApp. A empresa sai de São Carlos e atende todo o estado de São Paulo.</p>'
+   }}
 ];
