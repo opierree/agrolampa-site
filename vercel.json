@@ -20,6 +20,56 @@
       "source": "/contato.html",
       "destination": "/sobre",
       "permanent": true
+    },
+    {
+      "source": "/noticias",
+      "destination": "/mercado",
+      "permanent": true
+    },
+    {
+      "source": "/noticias.html",
+      "destination": "/mercado",
+      "permanent": true
+    },
+    {
+      "source": "/anuncie",
+      "destination": "/sobre",
+      "permanent": true
+    },
+    {
+      "source": "/anuncie.html",
+      "destination": "/sobre",
+      "permanent": true
+    },
+    {
+      "source": "/parceiros/om-baterias",
+      "destination": "/parceiro?p=om",
+      "permanent": true
+    },
+    {
+      "source": "/parceiros/flora-souza",
+      "destination": "/parceiro?p=flora",
+      "permanent": true
+    },
+    {
+      "source": "/parceiros/tc-construtora",
+      "destination": "/parceiro?p=tc",
+      "permanent": true
+    },
+    {
+      "source": "/parceiros/pallone-motors",
+      "destination": "/parceiro?p=pallone",
+      "permanent": true
+    },
+    {
+      "source": "/parceiros",
+      "destination": "/servicos",
+      "permanent": true
+    },
+    {
+      "source": "/parceiros/:slug*",
+      "destination": "/servicos",
+      "permanent": true
     }
   ],
   "headers": [
