@@ -102,7 +102,7 @@ var PARCEIROS = [
    servicos:["Café artesanal","Micro-torrefação","Torra fresca toda semana","Visita aos cafezais","Degustação"],
    endereco:"Estrada do Matadouro – Zona rural, Torrinha/SP · CEP 17360-000", placeId:"ChIJQ6kvTE1zx5QREsrKyJWzA34", horario:["Todos os dias: 9h às 17h"],
    logo:"img/parceiros/logo-lote33.jpg", cheio:true, tom:"#4a3b30", foto:"https://images.unsplash.com/photo-1654815439629-5e93cb7f74a1?fm=jpg&q=80&w=900&auto=format&fit=crop", fotoAlt:"Pé de café com frutos maduros",
-   tel:"+5519981166072", telTxt:"(19) 98116-6072", insta:"lote33_cafe"},
+   tel:"+5519981166072", telTxt:"(19) 98116-6072", insta:"lote33_cafe", site:"https://lote33.demo.cleverlabs.com.br/"},
   {id:"azevedo", endereco:"R. Dom Pedro II, 2461 – Vila Monteiro, São Carlos/SP", placeId:"ChIJ25gc34J3uJQRWAw2mxXoPbE", horario:["Seg a sex: 8h às 18h", "Sábado: 8h às 13h", "Domingo: fechado"],
    nome:"Azevedo Estética Automotiva", cat:"veiculos", plano:"parceiro", desde:2014,
    seg:"Estética automotiva", resumo:"Lavagem, polimento e estética automotiva em São Carlos. R. Dom Pedro II, 2461 – Vila Monteiro. Seg a sex 8h–18h, sáb 8h–13h.",
