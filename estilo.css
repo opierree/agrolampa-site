@@ -807,3 +807,18 @@ html{-webkit-text-size-adjust:100%}
   .busca-ico{left:14px}
   .topo .btn{min-height:40px;padding:9px 18px;font-size:14px;gap:8px}
 }
+
+/* v7.2 — abertura mais baixa */
+.abertura{min-height:min(500px,calc(100svh - 104px))}
+.abertura .wrap{padding-block:clamp(28px,5vh,52px)}
+.abertura h1{font-size:clamp(36px,4.6vw,66px)}
+.abertura p{margin:14px 0 22px}
+.abertura-rodape{margin-top:20px}
+@media (max-width:760px){.abertura{min-height:420px}}
+.abertura h1{max-width:17ch}
+@media (max-width:760px){
+  .abertura h1{font-size:31px}
+  .abertura p{font-size:15.5px;margin:10px 0 16px}
+  .abertura .wrap{padding-block:24px 22px}
+  .abertura-rodape{margin-top:14px}
+}
