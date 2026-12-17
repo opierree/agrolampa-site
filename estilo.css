@@ -842,6 +842,7 @@ html{-webkit-text-size-adjust:100%}
   .mc-pags{display:flex;flex-direction:column}
   .mc-pags a{padding:12px 4px;font-size:17px;font-weight:600;color:var(--tinta);text-decoration:none;border-bottom:1px solid var(--linha)}
   .mc-pags a[aria-current]{color:var(--folha)}
+  .mc-pags a:last-child{border-bottom:0}
   .mc-rot{margin:18px 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave)}
   .mc-cats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .mc-cat{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:10px;border:1px solid var(--linha);border-radius:12px;text-decoration:none;color:var(--tinta);font-size:14px;font-weight:600;line-height:1.2}
