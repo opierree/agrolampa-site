@@ -822,3 +822,35 @@ html{-webkit-text-size-adjust:100%}
   .abertura .wrap{padding-block:24px 22px}
   .abertura-rodape{margin-top:14px}
 }
+
+/* v7.3 — topo do celular menor + menu de 3 listras */
+.menu-abrir,.menu-cel{display:none}
+@media (max-width:920px){
+  html{scroll-padding-top:72px}
+  .topo .wrap{height:68px;gap:8px}
+  .marca img{height:54px;width:auto}
+  .busca-abrir{width:40px;height:40px}
+  .topo .btn{min-height:40px;padding:8px 14px;font-size:13.5px}
+  .menu-abrir{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--linha);background:#fff;cursor:pointer;padding:0}
+  .menu-abrir span{display:block;width:18px;height:2px;border-radius:2px;background:var(--tinta);transition:transform .2s,opacity .2s}
+  .menu-abrir.aberto span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .menu-abrir.aberto span:nth-child(2){opacity:0}
+  .menu-abrir.aberto span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .menu-cel{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--linha);box-shadow:0 24px 40px -20px rgba(0,0,0,.35);max-height:calc(100svh - 68px);overflow-y:auto;z-index:60}
+  .menu-cel[hidden]{display:none}
+  .mc-in{padding:12px var(--gutter,20px) 22px}
+  .mc-pags{display:flex;flex-direction:column}
+  .mc-pags a{padding:12px 4px;font-size:17px;font-weight:600;color:var(--tinta);text-decoration:none;border-bottom:1px solid var(--linha)}
+  .mc-pags a[aria-current]{color:var(--folha)}
+  .mc-rot{margin:18px 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave)}
+  .mc-cats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .mc-cat{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:10px;border:1px solid var(--linha);border-radius:12px;text-decoration:none;color:var(--tinta);font-size:14px;font-weight:600;line-height:1.2}
+  .mc-cat svg{grid-row:1/3;width:24px;height:24px}
+  .mc-cat small{font-size:11.5px;font-weight:500;color:var(--tinta-suave)}
+  html.menu-on{overflow:hidden}
+  html.menu-on .zap-fixo{display:none}
+}
+@media (max-width:420px){
+  .topo .btn{padding:8px 12px;font-size:13px}
+  .marca img{height:48px}
+}

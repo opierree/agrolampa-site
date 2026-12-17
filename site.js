@@ -307,4 +307,21 @@
     var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ativar(passos.indexOf(e.target))})},{rootMargin:'-45% 0px -45% 0px'});
     passos.forEach(function(p){obs.observe(p)});
   }
+
+  /* Menu do celular (3 listras): páginas + categorias */
+  (function(){
+    var topo=document.querySelector('.topo .wrap'),menu=document.querySelector('.topo .menu');if(!topo||!menu)return;
+    var bt=document.createElement('button');bt.className='menu-abrir';bt.type='button';bt.setAttribute('aria-label','Abrir menu');bt.setAttribute('aria-expanded','false');bt.setAttribute('aria-controls','menu-cel');
+    bt.innerHTML='<span></span><span></span><span></span>';
+    var pn=document.createElement('div');pn.className='menu-cel';pn.id='menu-cel';pn.hidden=true;
+    var pags=Array.prototype.map.call(menu.querySelectorAll('a'),function(a){return '<a href="'+a.getAttribute('href')+'"'+(a.getAttribute('aria-current')?' aria-current="page"':'')+'>'+esc(a.textContent)+'</a>'}).join('');
+    var cats=window.CATEGORIAS?CATEGORIAS.map(function(c){var n=contar(c.id);return '<a class="mc-cat" href="servicos.html#'+c.id+'">'+icone(c.icone)+'<span>'+esc(c.nome)+'</span><small>'+(n?n+(n>1?' empresas':' empresa'):'Em breve')+'</small></a>'}).join(''):'';
+    pn.innerHTML='<div class="mc-in"><nav class="mc-pags" aria-label="Páginas"><a href="index.html">Início</a>'+pags+'</nav>'+(cats?'<p class="mc-rot">Categorias</p><div class="mc-cats">'+cats+'</div>':'')+'</div>';
+    topo.appendChild(bt);document.querySelector('.topo').appendChild(pn);
+    function fechar(){pn.hidden=true;bt.setAttribute('aria-expanded','false');bt.classList.remove('aberto');document.documentElement.classList.remove('menu-on')}
+    bt.addEventListener('click',function(){if(pn.hidden){pn.hidden=false;bt.setAttribute('aria-expanded','true');bt.classList.add('aberto');document.documentElement.classList.add('menu-on')}else fechar()});
+    pn.addEventListener('click',function(e){if(e.target.closest('a'))fechar()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pn.hidden){fechar();bt.focus()}});
+    addEventListener('resize',function(){if(innerWidth>920&&!pn.hidden)fechar()});
+  })();
 })();
